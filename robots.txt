@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shinefrogregister86.github.io/subnautica-trainer-mod-menu/sitemap.xml

@@ -1,0 +1,15 @@
+subnautica-trainer-mod-menu
+subnautica-trainer
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+export-list
+subnautica
+subnautica-windows
+subnautica-tool
+subnautica-trainer-windows
+subnautica-trainer-tool
+subnautica-save-editor
+subnautica-config-editor
